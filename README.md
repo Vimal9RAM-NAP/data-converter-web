@@ -1,8 +1,4 @@
 # Data Magician
-![GitHub Stars](https://img.shields.io/github/stars/YOUR_USERNAME/data-magician?style=for-the-badge)
-![GitHub Forks](https://img.shields.io/github/forks/YOUR_USERNAME/data-magician?style=for-the-badge)
-![GitHub Issues](https://img.shields.io/github/issues/YOUR_USERNAME/data-magician?style=for-the-badge)
-![GitHub Last Commit](https://img.shields.io/github/last-commit/YOUR_USERNAME/data-magician?style=for-the-badge)
 
 A lightweight, browser-based data conversion tool designed to transform structured data between multiple formats quickly and efficiently.
 Data Magician provides a simple interface for converting JSON, CSV, TSV, YAML and XML data into different output formats, with support for file uploads, drag-and-drop input, live statistics and downloadable results.
