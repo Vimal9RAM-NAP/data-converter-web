@@ -2,13 +2,14 @@
   <img src="assets/logo-banner1.png" alt="Data Magician" width="100%">
 </div>
 
-A lightweight, browser-based data conversion tool designed to transform structured data between multiple formats quickly and efficiently.
-Data Magician provides a simple interface for converting JSON, CSV, TSV, YAML and XML data into different output formats, with support for file uploads, drag-and-drop input, live statistics and downloadable results.
+*A lightweight, browser-based data conversion tool designed to transform structured data between multiple formats quickly and efficiently.*
+***Data Magician*** *provides a simple interface for converting JSON, CSV, TSV, YAML and XML data into different output formats, with support for file uploads, drag-and-drop input, live statistics and downloadable results.*
 
 ## Overview
 
-Data Magician is a frontend-based utility that simplifies working with structured data. Instead of manually rewriting data between formats, users can paste or upload their data, select the desired output format and transform it directly in the browser.
-The application focuses on simplicity, usability and a clean interface.
+*Data Magician is a frontend-based utility that simplifies working with structured data. Instead of manually rewriting data between formats, users can paste or upload their data, select the desired output format and transform it directly in the browser.*
+
+*The application focuses on simplicity, usability and a clean interface.*
 
 ## Features
 
@@ -86,11 +87,11 @@ cd data-magician
 
 ### 3. Run the Application
 
-Open `index.html` directly in your browser.
+*Open `index.html` directly in your browser.*
 
-Alternatively, use the VS Code Live Server extension to run the application locally.
+*Alternatively, use the VS Code Live Server extension to run the application locally.*
 
-No backend server or database is required.
+*No backend server or database is required.*
 
 ## How to Use
 
@@ -104,14 +105,14 @@ No backend server or database is required.
 8. Download the result using the Download Output button.
 
 ## Interface
-The application uses a dark interface with orange accents, designed around a simple two-panel layout.
+*The application uses a dark interface with orange accents, designed around a simple two-panel layout.*
 - **Input Panel:** Accepts pasted data and uploaded files.
 - **Control Panel:** Contains format selection and conversion options.
 - **Output Panel:** Displays the transformed data and provides download functionality.
 
 ## Implementation Highlights
 
-Some of the core functions used in the application include:
+*Some of the core functions used in the application include:*
 
 | Function | Purpose |
 |:---|:---|
