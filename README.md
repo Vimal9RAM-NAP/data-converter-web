@@ -2,6 +2,15 @@
   <img src="assets/logo-banner1.png" alt="Data Magician" width="100%">
 </div>
 
+<div align="center">
+
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+
+</div>
+
 *A lightweight, browser-based data conversion tool designed to transform structured data between multiple formats quickly and efficiently.*
 ***Data Magician*** *provides a simple interface for converting JSON, CSV, TSV, YAML and XML data into different output formats, with support for file uploads, drag-and-drop input, live statistics and downloadable results.*
 
