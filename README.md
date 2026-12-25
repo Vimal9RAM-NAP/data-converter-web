@@ -12,6 +12,7 @@
 </div>
 
 *A lightweight, browser-based data conversion tool designed to transform structured data between multiple formats quickly and efficiently.*
+
 ***Data Magician*** *provides a simple interface for converting JSON, CSV, TSV, YAML and XML data into different output formats, with support for file uploads, drag-and-drop input, live statistics and downloadable results.*
 
 ## Overview
