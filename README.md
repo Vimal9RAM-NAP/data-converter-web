@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo-banner.png" alt="Data Magician" width="100%">
+  <img src="assets/logo-banner1.png" alt="Data Magician" width="100%">
 </div>
 
 A lightweight, browser-based data conversion tool designed to transform structured data between multiple formats quickly and efficiently.
